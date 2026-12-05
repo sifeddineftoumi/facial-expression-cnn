@@ -1,0 +1,11 @@
+﻿# Dépendances du projet CNN FER-2013
+# Environnement : Windows 11, Python 3.12
+
+tensorflow==2.20.0
+keras==3.15.1
+numpy==2.2.6
+scikit-learn==1.9.1
+matplotlib==3.11.2
+pillow==13.0.0
+pytest==9.2.0
+opencv-python==4.12.0.88

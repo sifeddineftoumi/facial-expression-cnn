@@ -1,0 +1,25 @@
+# Environnement virtuel
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Données (jeu FER-2013 : volumineux et soumis à licence Kaggle)
+data/fer2013/*
+!data/fer2013/.gitkeep
+
+# Modèles entraînés et résultats générés
+models/*
+!models/.gitkeep
+results/*
+!results/.gitkeep
+
+# Divers
+*.zip
+.env
+.DS_Store
+Thumbs.db
